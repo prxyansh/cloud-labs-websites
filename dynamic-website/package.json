@@ -1,0 +1,12 @@
+{
+  "name": "dynamic-website-lab",
+  "version": "1.0.0",
+  "description": "A simple dynamic website for AWS/Azure hosting lab",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
